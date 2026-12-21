@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nacho – the open source team chat</title>
+<meta name="description" content="Nacho is an open source, multi-tenant team chat that runs in your own Kubernetes cluster.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/press-start-2p-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="page">
+  <div class="scan" aria-hidden="true"></div>
+  <div aria-hidden="true" style="position: absolute; left: 40%; top: 160px; width: 6px; height: 6px; background: #ffd23f"></div>
+  <div aria-hidden="true" style="position: absolute; left: 58%; top: 96px; width: 4px; height: 4px; background: #3ce0c0"></div>
+  <div aria-hidden="true" style="position: absolute; left: 92%; top: 220px; width: 6px; height: 6px; background: #ff3c38"></div>
+  <div aria-hidden="true" style="position: absolute; left: 6%; top: 620px; width: 4px; height: 4px; background: #cbb8ff"></div>
+  <div aria-hidden="true" style="position: absolute; left: 88%; top: 1400px; width: 4px; height: 4px; background: #ffd23f"></div>
+  <div aria-hidden="true" style="position: absolute; left: 4%; top: 2500px; width: 6px; height: 6px; background: #3ce0c0"></div>
+  <div aria-hidden="true" style="position: absolute; left: 95%; top: 3600px; width: 4px; height: 4px; background: #ff3c38"></div>
+
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="#top"><img src="favicon.svg" width="40" height="40" alt="">NACHO</a>
+      <div class="nav-links">
+        <a href="#features">FEATURES</a>
+        <a href="#bonus">MORE</a>
+        <a href="https://github.com/u-nik/nacho-chat/blob/main/docs/operations.md">DOCS</a>
+        <a href="https://github.com/u-nik/nacho-chat">GITHUB</a>
+      </div>
+    </nav>
+
+    <header id="top" style="display: flex; flex-wrap: wrap; gap: 64px; align-items: center; padding: 96px 0 72px">
+      <div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+        <p style="margin: 0; font-size: 12px; line-height: 1.8; color: #3ce0c0">1 PLAYER · OPEN SOURCE · FREE TO PLAY</p>
+        <h1 style="margin: 0; font-size: clamp(56px, 9vw, 112px); line-height: 1; color: #ffd23f; text-shadow: 6px 6px 0 #ff3c38, 12px 12px 0 #7b2cbf">NACHO</h1>
+        <p style="margin: 8px 0 0; font-size: 16px; line-height: 1.9; color: #f1eaff">THE OPEN SOURCE TEAM CHAT.<br>NOW WITH EXTRA CHEESE.</p>
+        <div style="display: flex; flex-wrap: wrap; gap: 28px; margin-top: 16px">
+          <a href="https://github.com/u-nik/nacho-chat" style="display: inline-flex; align-items: center; gap: 12px; padding: 20px 28px; background: #ffd23f; color: #14081f; font-size: 14px; text-decoration: none; box-shadow: 6px 6px 0 #ff3c38">
+            <svg width="14" height="14" viewBox="0 0 7 7" shape-rendering="crispEdges" aria-hidden="true"><g fill="#14081f"><rect x="0" y="0" width="2" height="7"></rect><rect x="2" y="1" width="2" height="5"></rect><rect x="4" y="2" width="2" height="3"></rect><rect x="6" y="3" width="1" height="1"></rect></g></svg>
+            PRESS START
+          </a>
+          <a href="https://github.com/u-nik/nacho-chat" style="display: inline-flex; align-items: center; padding: 16px 24px; border: 4px solid #3ce0c0; color: #3ce0c0; font-size: 14px; text-decoration: none">STAR ON GITHUB</a>
+        </div>
+      </div>
+      <div style="flex: 0 1 400px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 28px">
+        <div style="position: relative; background: #ffffff; color: #14081f; font-size: 12px; line-height: 1.8; padding: 14px 20px; box-shadow: 0 -4px 0 #000000, 0 4px 0 #000000, -4px 0 0 #000000, 4px 0 0 #000000">
+          HOLA! READY TO CHAT?
+          <div aria-hidden="true" style="position: absolute; left: 50%; bottom: -16px; width: 12px; height: 12px; background: #ffffff; box-shadow: 4px 0 0 #000000, -4px 0 0 #000000, 0 4px 0 #000000"></div>
+        </div>
+        <svg class="bob" width="320" height="320" viewBox="0 0 20 20" shape-rendering="crispEdges" role="img" aria-label="Pixel nacho chip with dripping cheese" style="max-width: 100%; height: auto">
+          <g fill="#6b2f0a"><rect x="1" y="3" width="18" height="2"></rect><rect x="2" y="5" width="16" height="2"></rect><rect x="3" y="7" width="14" height="2"></rect><rect x="4" y="9" width="12" height="2"></rect><rect x="5" y="11" width="10" height="2"></rect><rect x="6" y="13" width="8" height="2"></rect><rect x="7" y="15" width="6" height="2"></rect><rect x="8" y="17" width="4" height="1"></rect><rect x="9" y="18" width="2" height="1"></rect></g>
+          <g fill="#f4a92a"><rect x="2" y="4" width="16" height="1"></rect><rect x="3" y="5" width="14" height="2"></rect><rect x="4" y="7" width="12" height="2"></rect><rect x="5" y="9" width="10" height="2"></rect><rect x="6" y="11" width="8" height="2"></rect><rect x="7" y="13" width="6" height="2"></rect><rect x="8" y="15" width="4" height="2"></rect><rect x="9" y="17" width="2" height="1"></rect></g>
+          <g fill="#ffd27a"><rect x="3" y="5" width="1" height="2"></rect><rect x="4" y="7" width="1" height="2"></rect><rect x="5" y="9" width="1" height="2"></rect></g>
+          <g fill="#c8741a"><rect x="12" y="8" width="1" height="1"></rect><rect x="7" y="9" width="1" height="1"></rect><rect x="10" y="12" width="1" height="1"></rect><rect x="9" y="14" width="1" height="1"></rect></g>
+          <g fill="#ffd400"><rect x="4" y="1" width="5" height="1"></rect><rect x="11" y="1" width="5" height="1"></rect><rect x="2" y="2" width="16" height="1"></rect><rect x="1" y="3" width="18" height="2"></rect><rect x="3" y="5" width="3" height="1"></rect><rect x="8" y="5" width="5" height="1"></rect><rect x="14" y="5" width="3" height="1"></rect><rect x="4" y="6" width="2" height="2"></rect><rect x="9" y="6" width="2" height="4"></rect><rect x="15" y="6" width="1" height="2"></rect></g>
+          <g fill="#e09000"><rect x="4" y="8" width="2" height="1"></rect><rect x="9" y="10" width="2" height="1"></rect><rect x="15" y="8" width="1" height="1"></rect></g>
+          <g fill="#fff3a6"><rect x="5" y="2" width="3" height="1"></rect><rect x="2" y="3" width="2" height="1"></rect></g>
+          <g fill="#e63022"><rect x="7" y="3" width="1" height="1"></rect><rect x="13" y="2" width="1" height="1"></rect><rect x="11" y="4" width="1" height="1"></rect></g>
+        </svg>
+      </div>
+    </header>
+  </div>
+
+  <div style="position: relative; border-top: 4px solid #7b2cbf; border-bottom: 4px solid #7b2cbf; background: #1f0d33">
+    <div class="wrap" style="padding-block: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 32px; font-size: 12px; color: #cbb8ff">
+      <span>GO</span><span style="color: #ff3c38">+</span><span>REACT</span><span style="color: #ff3c38">+</span><span>POSTGRESQL</span><span style="color: #ff3c38">+</span><span>NATS</span><span style="color: #ff3c38">+</span><span>KUBERNETES</span><span style="color: #ff3c38">+</span><span>APACHE 2.0</span>
+    </div>
+  </div>
+
+  <main id="features" class="wrap" style="padding-top: 120px; display: flex; flex-direction: column; gap: 120px">
+    <header style="display: flex; flex-direction: column; gap: 20px; max-width: 760px">
+      <p style="margin: 0; font-size: 12px; color: #3ce0c0">STAGE 2 · FEATURES</p>
+      <h2 style="margin: 0; font-size: clamp(32px, 5vw, 48px); line-height: 1.3; color: #ffd23f; text-shadow: 4px 4px 0 #ff3c38, 8px 8px 0 #7b2cbf">CHOOSE YOUR<br>POWER-UPS</h2>
+      <p style="margin: 8px 0 0; font-size: 14px; line-height: 2; color: #f1eaff">Everything a team chat needs, plus a few extra layers of cheese.</p>
+    </header>
+
+    <!-- 01 Spaces -->
+    <section class="feature">
+      <div class="panel" style="padding: 40px; display: flex; gap: 40px; align-items: center">
+        <div style="background: #0d0418; padding: 16px; display: flex; flex-direction: column; gap: 16px">
+          <span style="width: 84px; height: 84px; background: #ffd23f; color: #14081f; font-size: 16px; display: flex; align-items: center; justify-content: center">AC</span>
+          <span style="position: relative; width: 84px; height: 84px; background: #3ce0c0; color: #14081f; font-size: 16px; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 0 4px #14081f, 0 0 0 8px #ffffff">NH<span style="position: absolute; right: -14px; top: -14px; width: 24px; height: 24px; background: #ff3c38; color: #ffffff; font-size: 10px; display: flex; align-items: center; justify-content: center">3</span></span>
+          <span style="width: 84px; height: 84px; background: #ff3c38; color: #ffffff; font-size: 16px; display: flex; align-items: center; justify-content: center">DD</span>
+          <span style="width: 76px; height: 76px; border: 4px dashed #7b2cbf; color: #cbb8ff; font-size: 20px; display: flex; align-items: center; justify-content: center">+</span>
+        </div>
+        <div style="flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 20px; font-size: 12px; line-height: 1.6">
+          <span style="color: #ffd23f; font-size: 14px">SELECT WORLD</span>
+          <span style="color: #cbb8ff">&nbsp; ACME CORP</span>
+          <span style="background: #3ce0c0; color: #14081f; padding: 6px 8px">► NACHO HQ</span>
+          <span style="color: #cbb8ff">&nbsp; DIP DEVS</span>
+          <span style="color: #3ce0c0; font-size: 10px; margin-top: 8px">NO RELOAD · NO RE-LOGIN</span>
+        </div>
+      </div>
+      <div class="copy">
+        <span>ITEM 01 · MULTI-TENANT</span>
+        <h3>SPACES</h3>
+        <p>One account, many Spaces. Every team gets its own Space with members, channels and files. The Space switcher hops between them without signing in again, and unread counters update live.</p>
+      </div>
+    </section>
+
+    <!-- 02 Live chat -->
+    <section class="feature">
+      <div class="panel">
+        <div style="padding: 16px 24px; border-bottom: 4px solid #7b2cbf; font-size: 12px; color: #ffffff"># guacamole</div>
+        <div style="padding: 28px 24px; display: flex; flex-direction: column; gap: 24px; font-size: 11px; line-height: 1.8">
+          <div style="display: flex; gap: 16px">
+            <span aria-hidden="true" style="width: 40px; height: 40px; flex: none; background: #ff7a00; box-shadow: inset -6px -6px 0 #b34f00"></span>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="color: #ffd23f">cheesy_dave</span>
+              <span style="color: #f1eaff">who brought the extra jalapeños?</span>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <span style="border: 3px solid #3ce0c0; padding: 2px 8px; color: #3ce0c0">+1 4</span>
+                <span style="border: 3px solid #7b2cbf; padding: 2px 8px; color: #cbb8ff">2 REPLIES</span>
+              </div>
+            </div>
+          </div>
+          <div style="display: flex; gap: 16px">
+            <span aria-hidden="true" style="width: 40px; height: 40px; flex: none; background: #3fa34d; box-shadow: inset -6px -6px 0 #276b31"></span>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="color: #ffd23f">jalapeno_jim</span>
+              <span style="color: #f1eaff"><span style="background: #7b2cbf; padding: 0 4px">@cheesy_dave</span> guilty. there are more.</span>
+            </div>
+          </div>
+          <div style="display: flex; align-items: center; gap: 10px; color: #a893d1; font-size: 10px">
+            <span class="blink" aria-hidden="true" style="display: inline-flex; gap: 4px"><span style="width: 6px; height: 6px; background: #a893d1"></span><span style="width: 6px; height: 6px; background: #a893d1"></span><span style="width: 6px; height: 6px; background: #a893d1"></span></span>
+            salsa_sue is typing
+          </div>
+        </div>
+      </div>
+      <div class="copy">
+        <span>ITEM 02 · REAL TIME</span>
+        <h3>LIVE CHAT</h3>
+        <p>Public and private channels, direct messages for two or a group, threads, reactions and mentions. Presence, typing indicator and read state keep everyone in sync.</p>
+      </div>
+    </section>
+
+    <!-- 03 Workflows -->
+    <section class="feature">
+      <div class="panel" style="padding: 40px; display: flex; flex-direction: column; align-items: flex-start; font-size: 11px; line-height: 1.8">
+        <div style="border: 4px solid #ffd23f; padding: 12px 16px; color: #ffd23f">TRIGGER · SOMEONE JOINS #onboarding</div>
+        <span aria-hidden="true" style="width: 4px; height: 24px; margin-left: 32px; background: #ffffff"></span>
+        <div style="border: 4px solid #3ce0c0; padding: 12px 16px; color: #3ce0c0">SEND · WELCOME MESSAGE</div>
+        <span aria-hidden="true" style="width: 4px; height: 24px; margin-left: 32px; background: #ffffff"></span>
+        <div style="border: 4px solid #cbb8ff; padding: 12px 16px; color: #cbb8ff">WAIT · 1 DAY</div>
+        <span aria-hidden="true" style="width: 4px; height: 24px; margin-left: 32px; background: #ffffff"></span>
+        <div style="border: 4px solid #ff3c38; padding: 12px 16px; color: #ff3c38">BUTTONS · NEED A HAND?</div>
+      </div>
+      <div class="copy">
+        <span>ITEM 03 · NO CODE</span>
+        <h3>WORKFLOWS</h3>
+        <p>A trigger and a list of steps, switched on per channel. Start by hand, on a schedule, by webhook or when something happens. Send messages, buttons and forms, wait, branch, call outside systems.</p>
+      </div>
+    </section>
+
+    <!-- 04 Bots & API -->
+    <section class="feature">
+      <div class="panel" style="padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+        <svg width="200" height="200" viewBox="0 0 10 10" shape-rendering="crispEdges" role="img" aria-label="Pixel robot"><rect x="4" y="0" width="2" height="1" fill="#ff3c38"></rect><rect x="4" y="1" width="2" height="1" fill="#cbb8ff"></rect><rect x="1" y="2" width="8" height="6" fill="#cbb8ff"></rect><rect x="3" y="4" width="1" height="1" fill="#14081f"></rect><rect x="6" y="4" width="1" height="1" fill="#14081f"></rect><rect x="3" y="6" width="4" height="1" fill="#14081f"></rect><rect x="0" y="4" width="1" height="2" fill="#cbb8ff"></rect><rect x="9" y="4" width="1" height="2" fill="#cbb8ff"></rect><rect x="2" y="8" width="2" height="2" fill="#7b2cbf"></rect><rect x="6" y="8" width="2" height="2" fill="#7b2cbf"></rect></svg>
+        <div style="flex: 1 1 200px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+          <div style="background: #000000; border: 4px solid #3ce0c0; padding: 14px; font-size: 10px; line-height: 2; color: #39ff14">POST /hooks/…<br>{"text": "build passed"}</div>
+          <div style="display: flex; gap: 10px; font-size: 10px; line-height: 1.8">
+            <span aria-hidden="true" style="width: 28px; height: 28px; flex: none; background: #cbb8ff"></span>
+            <div><span style="color: #ffd23f">build-bot</span> <span style="background: #7b2cbf; padding: 0 4px; color: #ffffff">BOT</span><br><span style="color: #f1eaff">build passed</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="copy">
+        <span>ITEM 04 · INTEGRATIONS</span>
+        <h3>BOTS &amp; API</h3>
+        <p>Bots act through scoped tokens on the same API as the web client. Incoming webhooks post with one HTTP call. Custom slash commands and event subscriptions connect your own services.</p>
+      </div>
+    </section>
+
+    <!-- 05 Shared channels -->
+    <section class="feature">
+      <div class="panel" style="padding: 40px; display: flex; flex-direction: column; gap: 28px">
+        <div style="display: flex; align-items: center; justify-content: space-between; gap: 12px">
+          <div style="flex: 1; min-width: 0; border: 4px solid #ffd23f; background: #0d0418; font-size: 10px; line-height: 1.8">
+            <div style="background: #ffd23f; color: #14081f; padding: 6px 10px">ACME CORP</div>
+            <div style="padding: 10px; display: flex; flex-direction: column; gap: 6px; color: #cbb8ff"><span># general</span><span style="background: #ffd23f; color: #14081f; padding: 0 4px"># launch</span><span># random</span></div>
+          </div>
+          <svg width="48" height="32" viewBox="0 0 12 8" shape-rendering="crispEdges" aria-hidden="true" style="flex: none"><g fill="#ffffff"><rect x="2" y="2" width="10" height="1"></rect><rect x="0" y="5" width="10" height="1"></rect><rect x="9" y="1" width="1" height="3"></rect><rect x="10" y="0" width="1" height="5"></rect><rect x="2" y="4" width="1" height="3"></rect><rect x="1" y="3" width="1" height="5"></rect></g></svg>
+          <div style="flex: 1; min-width: 0; border: 4px solid #3ce0c0; background: #0d0418; font-size: 10px; line-height: 1.8">
+            <div style="background: #3ce0c0; color: #14081f; padding: 6px 10px">NACHO HQ</div>
+            <div style="padding: 10px; display: flex; flex-direction: column; gap: 6px; color: #cbb8ff"><span># general</span><span style="background: #3ce0c0; color: #14081f; padding: 0 4px"># launch</span><span># dips</span></div>
+          </div>
+        </div>
+        <span style="font-size: 10px; color: #3ce0c0; text-align: center">MESSAGES · FILES · REACTIONS</span>
+      </div>
+      <div class="copy">
+        <span>ITEM 05 · CO-OP MODE</span>
+        <h3>SHARED CHANNELS</h3>
+        <p>Work with another company in one channel, each team from its own Space. Messages, replies, files and reactions cross over, and each side keeps its own rules.</p>
+      </div>
+    </section>
+
+    <!-- 06 Self-hosted -->
+    <section class="feature">
+      <div class="panel" style="padding: 40px; display: flex; flex-wrap: wrap; gap: 32px; align-items: center">
+        <svg width="168" height="196" viewBox="0 0 12 14" shape-rendering="crispEdges" role="img" aria-label="Pixel server rack"><rect x="0" y="0" width="12" height="14" fill="#0d0418"></rect><rect x="1" y="1" width="10" height="3" fill="#cbb8ff"></rect><rect x="1" y="5" width="10" height="3" fill="#cbb8ff"></rect><rect x="1" y="9" width="10" height="3" fill="#cbb8ff"></rect><rect x="2" y="2" width="1" height="1" fill="#39ff14"></rect><rect x="2" y="6" width="1" height="1" fill="#39ff14"></rect><rect x="2" y="10" width="1" height="1" fill="#ffd23f"></rect><rect x="4" y="2" width="1" height="1" fill="#3ce0c0"></rect><rect x="7" y="2" width="3" height="1" fill="#14081f"></rect><rect x="7" y="6" width="3" height="1" fill="#14081f"></rect><rect x="7" y="10" width="3" height="1" fill="#14081f"></rect><rect x="1" y="13" width="2" height="1" fill="#7b2cbf"></rect><rect x="9" y="13" width="2" height="1" fill="#7b2cbf"></rect></svg>
+        <div style="flex: 1 1 220px; min-width: 0; background: #000000; border: 4px solid #3ce0c0; padding: 14px; font-size: 10px; line-height: 2; color: #39ff14; overflow-wrap: anywhere">$ helm install nacho \<br>&nbsp;&nbsp;oci://ghcr.io/u-nik/nacho-chat/nacho<br><span style="color: #ffd23f">&gt; nacho is served.</span><span class="blink">_</span></div>
+      </div>
+      <div class="copy">
+        <span>ITEM 06 · HOME CONSOLE</span>
+        <h3>SELF-HOSTED</h3>
+        <p>One Helm chart for every installation, from a single node to an existing cluster. Bring your own PostgreSQL, object storage or Keycloak. Apache 2.0, signed images, nothing held back.</p>
+      </div>
+    </section>
+
+    <section id="bonus">
+      <h3>BONUS ITEMS</h3>
+      <ul>
+        <li>Full-text search, Cmd/Ctrl+K</li>
+        <li>File uploads with virus scan</li>
+        <li>Slash commands</li>
+        <li>Browser, Web Push and email notifications</li>
+        <li>Scheduled messages</li>
+        <li>Pinned messages</li>
+        <li>User groups</li>
+        <li>Custom emoji per Space</li>
+        <li>Link previews</li>
+        <li>Rich text or plain Markdown</li>
+        <li>Roles, guests and invitations</li>
+        <li>Presence and typing indicator</li>
+        <li>Tenant isolation with row-level security</li>
+        <li>Data export per account and Space</li>
+        <li>Sign-in via Keycloak, Google, Microsoft</li>
+        <li>Desktop client (coming soon)</li>
+        <li>Hosted service in the EU (planned)</li>
+        <li>Go, React, PostgreSQL, NATS</li>
+      </ul>
+    </section>
+
+    <section class="cta">
+      <div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+        <h3>CONTINUE?<span class="blink" aria-hidden="true"></span></h3>
+        <p style="margin: 0; font-size: 12px; line-height: 2; color: #f1eaff">No release yet. Milestones M0 to M5 are done. Grab the source and play along.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 20px">
+        <a href="https://github.com/u-nik/nacho-chat/blob/main/docs/specification.md" style="padding: 18px 24px; background: #ffd23f; color: #14081f; font-size: 13px; text-decoration: none; text-align: center; box-shadow: 6px 6px 0 #ff3c38">READ THE SPEC</a>
+        <a href="https://github.com/u-nik/nacho-chat/blob/main/docs/operations.md" style="padding: 14px 20px; border: 4px solid #3ce0c0; color: #3ce0c0; font-size: 13px; text-decoration: none; text-align: center">SELF-HOSTING GUIDE</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <span class="blink" style="color: #ffd23f">INSERT COIN TO CONTINUE</span>
+    <span>APACHE 2.0 · GITHUB.COM/U-NIK/NACHO-CHAT</span>
+    <span><a href="impressum.html">IMPRESSUM</a> · <a href="datenschutz.html">DATENSCHUTZ</a></span>
+  </footer>
+</div>
+</body>
+</html>
